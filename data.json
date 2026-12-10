@@ -12,15 +12,6 @@
       "description": "Test",
       "link": "",
       "stack": []
-    },
-    {
-      "name": "Ticket bot",
-      "description": "A Discord bot that opens private support tickets and saves transcripts.",
-      "stack": [
-        "discord.js",
-        "Node.js"
-      ],
-      "link": ""
     }
   ],
   "skills": [
