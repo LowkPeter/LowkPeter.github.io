@@ -5,18 +5,7 @@
   "status": "Open to new projects",
   "email": "hello@example.com",
   "github": "https://github.com/LowkPeter",
-  "servers": [
-    {
-      "name": "Pixel Hangout",
-      "rank": "Developer",
-      "type": "Discord server",
-      "since": "2024 to now",
-      "members": "8,500 members",
-      "notes": [
-        "Built the ticket, leveling and verification bots"
-      ]
-    }
-  ],
+  "servers": [],
   "projects": [
     {
       "name": "Ticket bot",
