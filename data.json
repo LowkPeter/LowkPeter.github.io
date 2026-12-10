@@ -1,3 +1,4 @@
+
 {
   "name": "LowkPeter",
   "headline": "I build plugins, bots and communities.",
@@ -12,8 +13,9 @@
       "type": "Minecraft server",
       "since": "1 December 2026",
       "members": "",
+      "discord_link": "https://discord.com/invite/aether-smp",
       "notes": [
-        "I moderate the server build config different plugins made a few and help out Moderators Server Invite: https://discord.com/invite/aether-smp"
+        "I moderate the server, build configurations, create plugins and help moderators."
       ]
     }
   ],
@@ -32,5 +34,5 @@
       "text": "Leading staff teams, running events, handling reports fairly"
     }
   ],
-  "background": "#000000"
+  "background": "linear-gradient(90deg, #16002E, #4B00A8, #9200FF, #D000FF)"
 }
