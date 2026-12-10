@@ -1,4 +1,3 @@
-
 {
   "name": "LowkPeter",
   "headline": "I build plugins, bots and communities.",
@@ -15,7 +14,7 @@
       "members": "",
       "discord_link": "https://discord.com/invite/aether-smp",
       "notes": [
-        "I moderate the server, build configurations, create plugins and help moderators."
+        "I moderate the server, help with configuration and plugins, make plugins, and support the moderator team."
       ]
     }
   ],
@@ -23,16 +22,17 @@
   "skills": [
     {
       "title": "Minecraft",
-      "text": "Java plugins with Paper and Spigot, LuckPerms setup, server configuration"
+      "text": "Java plugins with Paper and Spigot, LuckPerms setup, server configuration."
     },
     {
       "title": "Discord",
-      "text": "Bots with discord.js, roles and permissions, moderation tools"
+      "text": "Bots with discord.js, roles and permissions, moderation tools."
     },
     {
       "title": "Community",
-      "text": "Leading staff teams, running events, handling reports fairly"
+      "text": "Leading staff teams, running events, handling reports fairly."
     }
   ],
-  "background": "linear-gradient(90deg, #16002E, #4B00A8, #9200FF, #D000FF)"
+  "contacts": [],
+  "background": "linear-gradient(110deg, #16002E, #4B00A8, #9200FF, #D000FF)"
 }
