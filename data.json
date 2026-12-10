@@ -7,6 +7,17 @@
   "github": "https://github.com/LowkPeter",
   "servers": [
     {
+      "name": "BlazeSMP",
+      "rank": "Ceo",
+      "type": "Minecraft server",
+      "since": "Im not Owner anymore",
+      "members": "",
+      "discord_link": "https://discord.gg/bAneHAD9Ea",
+      "notes": [
+        "Make the server do applications and Manage staff"
+      ]
+    },
+    {
       "name": "AetherSMP",
       "rank": "Admin",
       "type": "Minecraft server",
