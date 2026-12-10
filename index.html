@@ -376,6 +376,11 @@
         }
       }
 
+      const discord = safeHttps(data.discord);
+      if (discord && /^https:\/\/discord\.com\/users\/\d{17,20}$/.test(discord)) {
+        links.push(`<a class="small-button" href="${escapeHTML(discord)}" target="_blank" rel="noopener noreferrer">Discord ↗</a>`);
+      }
+
       const github = safeHttps(data.github);
       if (github) links.push(`<a class="small-button" href="${escapeHTML(github)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>`);
 
