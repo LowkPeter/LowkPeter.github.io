@@ -21,5 +21,5 @@
       "text": "Leading staff teams, running events, handling reports fairly"
     }
   ],
-  "background": "#D000FF"
+  "background": "linear-gradient(90deg, #16002E, #4B00A8, #9200FF, #D000FF)"
 }
