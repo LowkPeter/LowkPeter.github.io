@@ -5,7 +5,18 @@
   "status": "Open to new projects",
   "email": "hello@example.com",
   "github": "https://github.com/LowkPeter",
-  "servers": [],
+  "servers": [
+    {
+      "name": "AetherSMP",
+      "rank": "Admin",
+      "type": "Minecraft server",
+      "since": "1 December 2026",
+      "members": "250",
+      "notes": [
+        "I moderate the server build config different plugins made a few and help out Moderators\nServer Invite: discord.gg/aether-smp"
+      ]
+    }
+  ],
   "projects": [],
   "skills": [
     {
