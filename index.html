@@ -79,6 +79,15 @@ fetch('data.json?v=' + Date.now(), { cache: 'no-store' })
   .then(r => r.json())
   .then(d => {
     document.title = d.name;
+    if (/^#[0-9a-f]{6}$/i.test(d.background || '')) {
+      const n = parseInt(d.background.slice(1), 16);
+      const lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
+      const root = document.documentElement;
+      root.dataset.theme = lum < 0.55 ? 'dark' : 'light';
+      root.style.setProperty('--bg', d.background);
+      root.style.setProperty('--card', `color-mix(in srgb, ${d.background}, ${lum < 0.55 ? 'white 8%' : 'white 55%'})`);
+      root.style.setProperty('--line', 'color-mix(in srgb, var(--ink) 18%, var(--bg))');
+    }
     for (const k of ['name', 'headline', 'intro', 'status']) document.getElementById(k).textContent = d[k];
     const mail = document.getElementById('email');
     mail.textContent = d.email; mail.href = 'mailto:' + d.email;
