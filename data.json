@@ -6,14 +6,7 @@
   "email": "hello@example.com",
   "github": "https://github.com/LowkPeter",
   "servers": [],
-  "projects": [
-    {
-      "name": "Test",
-      "description": "Test",
-      "link": "",
-      "stack": []
-    }
-  ],
+  "projects": [],
   "skills": [
     {
       "title": "Minecraft",
