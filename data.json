@@ -1,0 +1,22 @@
+{
+  "name": "LowkPeter",
+  "headline": "I build plugins, bots and communities.",
+  "intro": "Developer and staff member for Minecraft and Discord communities. I write plugins and bots, run servers, and help keep communities friendly and well organized.",
+  "status": "Open to new projects",
+  "email": "hello@example.com",
+  "github": "https://github.com/LowkPeter",
+  "servers": [
+    { "name": "Skyblock Realms", "rank": "Admin", "type": "Minecraft server", "since": "2025 to now", "members": "12,000 players",
+      "notes": ["Manage a staff team of 15 moderators and helpers", "Plan seasonal events and server updates"] },
+    { "name": "Pixel Hangout", "rank": "Developer", "type": "Discord server", "since": "2024 to now", "members": "8,500 members",
+      "notes": ["Built the ticket, leveling and verification bots"] }
+  ],
+  "projects": [
+    { "name": "Ticket bot", "description": "A Discord bot that opens private support tickets and saves transcripts.", "stack": ["discord.js", "Node.js"], "link": "" }
+  ],
+  "skills": [
+    { "title": "Minecraft", "text": "Java plugins with Paper and Spigot, LuckPerms setup, server configuration" },
+    { "title": "Discord", "text": "Bots with discord.js, roles and permissions, moderation tools" },
+    { "title": "Community", "text": "Leading staff teams, running events, handling reports fairly" }
+  ]
+}

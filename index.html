@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Alex Morgan — Software developer</title>
+<title>LowkPeter</title>
 <meta name="claude:search" content="A personal portfolio website for a software developer and Minecraft and Discord server staff member. Visitors see server ranks held such as admin, developer and moderator, browse selected projects with their tech stacks and links, see a list of skills, and find contact details. Clean single-page layout with large type, pine-green and ochre colors, and light and dark modes. Also known as a developer homepage, resume site, or personal website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@ nav ul a:hover{color:var(--accent)}
 .status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--warm)}
 section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
 h2{font-size:2rem;letter-spacing:-.02em;margin:0 0 2.5rem}
-.project{display:grid;grid-template-columns:5rem 1fr;gap:1.5rem;padding:2rem 0;border-top:1px solid var(--line)}
+.project{display:grid;grid-template-columns:1fr;gap:1.5rem;padding:2rem 0;border-top:1px solid var(--line)}
 .project:first-of-type{border-top:0;padding-top:0}
 .year{color:var(--muted);font-weight:500}
 .project h3{font-size:1.5rem;margin:0 0 .5rem}
@@ -54,66 +54,48 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
 </head>
 <body>
 <div class="wrap">
-<nav><strong>Alex Morgan</strong>
-<ul><li><a href="#servers">Servers</a></li><li><a href="#work">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-
+<nav><strong id="name"></strong>
+<ul><li><a href="#servers">Servers</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 <header class="hero">
-<h1>I build software people rely on.</h1>
-<p>Developer and staff member for Minecraft and Discord communities. I write plugins and bots, run servers, and help keep communities friendly and well organized.</p>
-<span class="status">Open to new projects from January</span>
+<h1 id="headline"></h1>
+<p id="intro"></p>
+<span class="status" id="status"></span>
 </header>
-
-<section id="servers">
-<h2>Server experience</h2>
-<div class="roles">
-<article class="role"><h3>Skyblock Realms</h3>
-<span class="rank">Admin</span><span class="meta">Minecraft server · 2025 to now · 12,000 players</span>
-<ul><li>Manage a staff team of 15 moderators and helpers</li><li>Plan seasonal events and server updates</li><li>Handle appeals and rule changes</li></ul></article>
-<article class="role"><h3>Pixel Hangout</h3>
-<span class="rank">Developer</span><span class="meta">Discord server · 2024 to now · 8,500 members</span>
-<ul><li>Built the ticket, leveling and verification bots</li><li>Set up roles, channels and permissions</li></ul></article>
-<article class="role"><h3>Survival Craft SMP</h3>
-<span class="rank">Moderator</span><span class="meta">Minecraft server · 2023 to 2024 · 3,000 players</span>
-<ul><li>Answered support tickets and handled reports</li><li>Helped new players get started</li></ul></article>
-</div>
-</section>
-
-<section id="work">
-<h2>Selected work</h2>
-<article class="project"><span class="year">2026</span><div>
-<h3>Ferry timetable app</h3>
-<p>Real-time departures and delay alerts for a regional ferry network. Cut page load to under one second on 3G.</p>
-<ul class="stack"><li>TypeScript</li><li>React</li><li>PostgreSQL</li></ul>
-<div class="links"><a href="#work">Live site</a><a href="#work">Source code</a></div></div></article>
-<article class="project"><span class="year">2025</span><div>
-<h3>Invoice sync service</h3>
-<p>A background service that reconciles invoices between three accounting systems, processing 40,000 records a day.</p>
-<ul class="stack"><li>Go</li><li>Kafka</li><li>Docker</li></ul>
-<div class="links"><a href="#work">Case study</a></div></div></article>
-<article class="project"><span class="year">2024</span><div>
-<h3>Open-source form validator</h3>
-<p>A tiny validation library with zero dependencies, used in over 200 projects on GitHub.</p>
-<ul class="stack"><li>JavaScript</li><li>Vitest</li></ul>
-<div class="links"><a href="#work">Source code</a></div></div></article>
-</section>
-
-<section id="skills">
-<h2>What I work with</h2>
-<div class="skills">
-<div><h3>Minecraft</h3><p>Java plugins with Paper and Spigot, LuckPerms setup, server configuration</p></div>
-<div><h3>Discord</h3><p>Bots with discord.js or Python, roles and permissions, moderation tools</p></div>
-<div><h3>Community</h3><p>Leading staff teams, running events, handling reports fairly</p></div>
-</div>
-</section>
-
+<section id="servers"><h2>Server experience</h2><div class="roles" id="server-list"></div></section>
+<section id="work"><h2>Projects</h2><div id="project-list"></div></section>
+<section id="skills"><h2>What I work with</h2><div class="skills" id="skill-list"></div></section>
 <section id="contact" class="contact">
 <h2>Get in touch</h2>
-<p>Have a project in mind or want to talk about a role? Send me an email.</p>
-<a class="mail" href="mailto:hello@example.com">hello@example.com</a>
-<div class="links" style="margin-top:1.5rem"><a href="#contact">GitHub</a><a href="#contact">LinkedIn</a></div>
+<p>Want me on your staff team or need a plugin or bot? Send me an email.</p>
+<a class="mail" id="email"></a>
+<div class="links" style="margin-top:1.5rem"><a id="github">GitHub</a></div>
 </section>
-
-<footer>© 2026 Alex Morgan</footer>
+<footer id="footer"></footer>
 </div>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
+fetch('data.json?v=' + Date.now(), { cache: 'no-store' })
+  .then(r => r.json())
+  .then(d => {
+    document.title = d.name;
+    for (const k of ['name', 'headline', 'intro', 'status']) document.getElementById(k).textContent = d[k];
+    const mail = document.getElementById('email');
+    mail.textContent = d.email; mail.href = 'mailto:' + d.email;
+    document.getElementById('github').href = safeUrl(d.github) || '#contact';
+    document.getElementById('footer').textContent = '© ' + new Date().getFullYear() + ' ' + d.name;
+    document.getElementById('server-list').innerHTML = d.servers.map(s => `
+      <article class="role"><h3>${esc(s.name)}</h3>
+      <span class="rank">${esc(s.rank)}</span><span class="meta">${esc([s.type, s.since, s.members].filter(Boolean).join(', '))}</span>
+      ${s.notes.length ? '<ul>' + s.notes.map(n => `<li>${esc(n)}</li>`).join('') + '</ul>' : ''}</article>`).join('');
+    document.getElementById('project-list').innerHTML = d.projects.map(p => `
+      <article class="project"><div>
+      <h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>
+      <ul class="stack">${p.stack.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      ${safeUrl(p.link) ? `<div class="links"><a href="${esc(p.link)}">View project</a></div>` : ''}</div></article>`).join('');
+    document.getElementById('skill-list').innerHTML = d.skills.map(s => `<div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join('');
+  })
+  .catch(() => { document.getElementById('headline').textContent = 'This page couldn’t load its data. Check that data.json is in the repository.'; });
+</script>
 </body>
 </html>
